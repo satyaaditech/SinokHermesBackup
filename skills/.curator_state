@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/home/satyaaditech/.hermes/logs/curator/20261126-024406",
-  "last_run_at": "2026-11-26T02:44:06.800777+00:00",
-  "last_run_duration_seconds": 0.499952,
-  "last_run_summary": "auto: 3 marked stale; llm: skipped (consolidation off)",
+  "last_report_path": "/home/satyaaditech/.hermes/logs/curator/20261203-024746",
+  "last_run_at": "2026-12-03T02:47:46.997827+00:00",
+  "last_run_duration_seconds": 0.496553,
+  "last_run_summary": "auto: 1 marked stale; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": "2026-09-29T15:26:01.808760+00:00",
   "paused": false,
-  "run_count": 20
+  "run_count": 21
 }
