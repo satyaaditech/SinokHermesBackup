@@ -75,15 +75,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 117
+        "completed": 118
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T07:28:46.115435+07:00",
-      "next_run_at": "2026-12-30T23:00:00+07:00",
-      "last_run_at": "2026-12-28T23:01:07.557439+07:00",
+      "next_run_at": "2026-12-31T23:00:00+07:00",
+      "last_run_at": "2026-12-29T23:01:08.031032+07:00",
       "last_status": "delivery_failed",
       "last_error": null,
       "last_delivery_error": "live adapter send failed: Chat not found; live adapter delivery to telegram:-1003256146835:1 failed: Chat not found; delivery error: Telegram send failed: Chat not found (target telegram:-1003256146835:1)",
@@ -98,13 +98,13 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-29T23:01:00.438997+07:00",
-        "by": "n8nserver:491:bbb76a097e08436b88ce7467ee7c510c"
+        "at": "2026-12-30T23:01:00.012231+07:00",
+        "by": "n8nserver:491:4dba8738287a4fd999408cb33c5009c2"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-29T23:00:00+07:00",
-        "dispatched_at": "2026-12-29T23:00:58.122134+07:00",
-        "lateness_seconds": 58.1,
+        "scheduled_at": "2026-12-30T23:00:00+07:00",
+        "dispatched_at": "2026-12-30T23:00:57.862639+07:00",
+        "lateness_seconds": 57.9,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -131,15 +131,15 @@
       "schedule_display": "15 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 117
+        "completed": 118
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T07:41:44.349637+07:00",
-      "next_run_at": "2026-12-29T23:15:00+07:00",
-      "last_run_at": "2026-12-28T23:16:00.127127+07:00",
+      "next_run_at": "2026-12-30T23:15:00+07:00",
+      "last_run_at": "2026-12-29T23:16:02.039886+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -155,8 +155,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-28T23:15:00+07:00",
-        "dispatched_at": "2026-12-28T23:15:57.862656+07:00",
+        "scheduled_at": "2026-12-29T23:15:00+07:00",
+        "dispatched_at": "2026-12-29T23:15:57.861721+07:00",
         "lateness_seconds": 57.9,
         "kind": "on_time"
       },
@@ -354,5 +354,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-29T23:01:00.441775+07:00"
+  "updated_at": "2026-12-30T23:01:00.015661+07:00"
 }
