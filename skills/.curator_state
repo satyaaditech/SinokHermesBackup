@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/home/satyaaditech/.hermes/logs/curator/20261224-035132",
-  "last_run_at": "2026-12-24T03:51:32.256823+00:00",
-  "last_run_duration_seconds": 0.433708,
+  "last_report_path": "/home/satyaaditech/.hermes/logs/curator/20261231-035553",
+  "last_run_at": "2026-12-31T03:55:53.500471+00:00",
+  "last_run_duration_seconds": 0.436492,
   "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": "2026-09-29T15:26:01.808760+00:00",
   "paused": false,
-  "run_count": 24
+  "run_count": 25
 }
