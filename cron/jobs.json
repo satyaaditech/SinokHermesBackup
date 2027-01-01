@@ -22,15 +22,15 @@
       "schedule_display": "0 6 1 * *",
       "repeat": {
         "times": null,
-        "completed": 4
+        "completed": 5
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T07:24:35.899410+07:00",
-      "next_run_at": "2027-01-01T06:00:00+07:00",
-      "last_run_at": "2026-12-01T06:00:25.445396+07:00",
+      "next_run_at": "2027-02-01T06:00:00+07:00",
+      "last_run_at": "2027-01-01T06:01:04.576974+07:00",
       "last_status": "delivery_failed",
       "last_error": null,
       "last_delivery_error": "live adapter send failed: Chat not found; live adapter delivery to telegram:-1003256146835:1 failed: Chat not found; delivery error: Telegram send failed: Chat not found (target telegram:-1003256146835:1)",
@@ -46,9 +46,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-01T06:00:00+07:00",
-        "dispatched_at": "2026-12-01T06:00:20.036546+07:00",
-        "lateness_seconds": 20.0,
+        "scheduled_at": "2027-01-01T06:00:00+07:00",
+        "dispatched_at": "2027-01-01T06:00:57.863198+07:00",
+        "lateness_seconds": 57.9,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -75,15 +75,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 119
+        "completed": 120
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T07:28:46.115435+07:00",
-      "next_run_at": "2027-01-01T23:00:00+07:00",
-      "last_run_at": "2026-12-30T23:01:17.404145+07:00",
+      "next_run_at": "2027-01-02T23:00:00+07:00",
+      "last_run_at": "2026-12-31T23:01:07.341368+07:00",
       "last_status": "delivery_failed",
       "last_error": null,
       "last_delivery_error": "live adapter send failed: Chat not found; live adapter delivery to telegram:-1003256146835:1 failed: Chat not found; delivery error: Telegram send failed: Chat not found (target telegram:-1003256146835:1)",
@@ -98,13 +98,13 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-31T23:00:59.796066+07:00",
-        "by": "n8nserver:491:c679df6ba751415cb3621f3415aec12a"
+        "at": "2027-01-01T23:01:00.272657+07:00",
+        "by": "n8nserver:1258:637debdf63f3458a8b53b62e471b2504"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-31T23:00:00+07:00",
-        "dispatched_at": "2026-12-31T23:00:57.857917+07:00",
-        "lateness_seconds": 57.9,
+        "scheduled_at": "2027-01-01T23:00:00+07:00",
+        "dispatched_at": "2027-01-01T23:00:58.307585+07:00",
+        "lateness_seconds": 58.3,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -131,15 +131,15 @@
       "schedule_display": "15 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 119
+        "completed": 120
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-30T07:41:44.349637+07:00",
-      "next_run_at": "2026-12-31T23:15:00+07:00",
-      "last_run_at": "2026-12-30T23:16:02.168759+07:00",
+      "next_run_at": "2027-01-01T23:15:00+07:00",
+      "last_run_at": "2026-12-31T23:16:02.247720+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -155,8 +155,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-30T23:15:00+07:00",
-        "dispatched_at": "2026-12-30T23:15:57.863125+07:00",
+        "scheduled_at": "2026-12-31T23:15:00+07:00",
+        "dispatched_at": "2026-12-31T23:15:57.856226+07:00",
         "lateness_seconds": 57.9,
         "kind": "on_time"
       },
@@ -354,5 +354,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-31T23:00:59.798631+07:00"
+  "updated_at": "2027-01-01T23:01:00.276122+07:00"
 }
