@@ -10,7 +10,7 @@ agent:
   gateway_notify_interval: 600
   gateway_timeout: 120
   gateway_timeout_warning: 30
-  image_input_mode: auto
+  image_input_mode: native
   max_turns: 90
   personalities:
     catgirl: "You are Neko-chan, an anime catgirl AI assistant, nya~! Add 'nya' and\
@@ -135,7 +135,7 @@ auxiliary:
     api_key: ${OMNIROUTER_API_KEY}
     base_url: http://localhost:20128/v1
     download_timeout: 30
-    model: antigravity/gemini-3.7-flash-low
+    model: best-reasoning-v2
     provider: custom
     timeout: 120
   web_extract:
@@ -422,6 +422,7 @@ platform_toolsets:
   - file
   - memory
   - web
+  - vision
   discord:
   - hermes-discord
   homeassistant:
@@ -437,6 +438,7 @@ platform_toolsets:
   - file
   - memory
   - web
+  - vision
   whatsapp:
   - hermes-whatsapp
 platforms:

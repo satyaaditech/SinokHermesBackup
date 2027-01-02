@@ -1,10 +1,10 @@
-Fin: Sheet 13W8pmkqdXwv_Nv4x-reIrw7m0JXOGVWENmXEtgrjG7U; Drv 1Rnsy7DuxI_2jHv2aGeDD-leNmOCBoggK; TB.SR:1_a4ddqjobKaZZ0cTGbRHGGi7oWENCZMcMmTmwonmLyM; KAO:1tx0V-tpxHBdoIAKfItRTJL_3DvQ7gFJH; Buku:1ZHL9fhyKLmM9mIyrBw11uTvsGBioPiD2GDq5L1IPgss.
+Buku: SSJ (Sasangka Jati), SPRA (Sabda Pratama), SKH (Sabda Khusus), WSJ (Wahyu Sasangka Jati), TKL (Taman Kamulyan Langgeng), BRSR (Bowo Raos Ing Salebeting raos), UUJM (Ular-Ular Juru Mengeti). 1ZHL9fhyKLmM9mIyrBw11uTvsGBioPiD2GDq5L1IPgss.
 §
 Ledger: 100% VERBATIM. Saldo Fisik salin persis tinta & urutan. Baris kosong tetap kosong. Beda rumus wajib SELISIH.
 §
-OmniRoute (:20128/v1): chat=daily-chat, vision=gemini-3.7-flash-low, img=gemini-3.1-flash-image (9:16=1024x1792).
+OmniRoute (:20128/v1): chat=daily-chat, vision=best-reasoning-v2, img=gemini-3.1-flash-image (9:16=1024x1792).
 §
-Server: n8nserver (192.168.0.112). Ports: 5678, share:8000, gym:8085, wiki:8090. exfat->/mnt/usb-nvme.
+Server: n8nserver. Ports:5678,8000,8085,8090,perpus:8113. NVMe:/mnt/usb-nvme. SNBPerpus(RO):~/shorts_factory/NVMe_Disk/snbperpus/storage/books
 §
 TG ...46835 th: 10(Farm) 12(AI) 44(Vlog) 433(Tens) 1014(Fin) 1096(SGS) 3443(Gym) 4038(Srv) 4305(Bis).
 §
